@@ -1,0 +1,22 @@
+{
+  "name": "achievement-hunter",
+  "version": "1.0.0",
+  "description": "Статистика, уровни, задания и цели по вашей библиотеке Steam",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["steam", "achievements", "dashboard", "express"],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.21.0"
+  },
+  "pkg": {
+    "assets": ["public/**/*"]
+  }
+}
